@@ -18,3 +18,5 @@ print("Addition:", calculator(10, 5, "+"))
 print("Subtraction:", calculator(10, 5, "-"))
 print("Multiplication:", calculator(10, 5, "*"))
 print("Division:", calculator(10, 5, "/"))
+
+print("Invalid operator:", calculator(10, 5, "%"))
