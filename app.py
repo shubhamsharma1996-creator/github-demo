@@ -20,3 +20,5 @@ print("Multiplication:", calculator(10, 5, "*"))
 print("Division:", calculator(10, 5, "/"))
 
 print("Invalid operator:", calculator(10, 5, "%"))
+
+print("Division by zero:", calculator(10, 0, "/"))
